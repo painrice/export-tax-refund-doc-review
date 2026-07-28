@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">工作流程</title>
+  <desc id="desc">三阶段工作流程：单证数据提取、勾稽核查与齐全性检查、备案单证目录生成</desc>
+
+  <rect width="1200" height="400" rx="16" fill="#F8FAFC"/>
+
+  <!-- Phase 1 -->
+  <g transform="translate(40, 30)">
+    <rect width="340" height="340" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect width="340" height="4" rx="2" fill="#2563EB"/>
+
+    <circle cx="32" cy="36" r="16" fill="#2563EB"/>
+    <text x="32" y="41" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="white">1</text>
+    <text x="58" y="41" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#0F172A">单证数据提取</text>
+
+    <text font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="14" fill="#475569">
+      <tspan x="24" y="78">从资料包中逐份提取各单证</tspan>
+      <tspan x="24" y="100">的关键数据，建立多单关联映射。</tspan>
+    </text>
+
+    <line x1="24" y1="118" x2="316" y2="118" stroke="#F1F5F9" stroke-width="1"/>
+
+    <circle cx="32" cy="142" r="4" fill="#2563EB" opacity="0.6"/>
+    <text x="44" y="146" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">报关单 / 通关放行通知书</text>
+
+    <circle cx="32" cy="168" r="4" fill="#2563EB" opacity="0.6"/>
+    <text x="44" y="172" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">出口合同 / 形式发票</text>
+
+    <circle cx="32" cy="194" r="4" fill="#2563EB" opacity="0.6"/>
+    <text x="44" y="198" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">增值税专用发票 / 购货合同</text>
+
+    <circle cx="32" cy="220" r="4" fill="#2563EB" opacity="0.6"/>
+    <text x="44" y="224" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">海运提单 / 进仓通知</text>
+
+    <circle cx="32" cy="246" r="4" fill="#2563EB" opacity="0.6"/>
+    <text x="44" y="250" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">收汇水单 / 付款回单</text>
+
+    <circle cx="32" cy="272" r="4" fill="#2563EB" opacity="0.6"/>
+    <text x="44" y="276" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">委托报关协议 / 情况说明</text>
+
+    <rect x="24" y="296" width="292" height="28" rx="6" fill="#EFF6FF"/>
+    <text x="170" y="315" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12" fill="#2563EB">覆盖 15 类单证  |  分维度并行提取</text>
+  </g>
+
+  <!-- Arrow 1→2 -->
+  <g transform="translate(388, 185)">
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#CBD5E1" stroke-width="2"/>
+    <polygon points="34,-5 44,0 34,5" fill="#CBD5E1"/>
+  </g>
+
+  <!-- Phase 2 -->
+  <g transform="translate(430, 30)">
+    <rect width="340" height="340" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect width="340" height="4" rx="2" fill="#059669"/>
+
+    <circle cx="32" cy="36" r="16" fill="#059669"/>
+    <text x="32" y="41" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="white">2</text>
+    <text x="58" y="41" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#0F172A">勾稽核查 + 齐全性</text>
+
+    <text font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="14" fill="#475569">
+      <tspan x="24" y="78">交叉比对各单证数据一致性，</tspan>
+      <tspan x="24" y="100">对照法规检查备案单证是否齐全。</tspan>
+    </text>
+
+    <line x1="24" y1="118" x2="316" y2="118" stroke="#F1F5F9" stroke-width="1"/>
+
+    <text x="24" y="142" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#0F172A">勾稽关系核查</text>
+    <circle cx="32" cy="164" r="4" fill="#059669" opacity="0.6"/>
+    <text x="44" y="168" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">单单比对（金额/数量/名称）</text>
+    <circle cx="32" cy="190" r="4" fill="#059669" opacity="0.6"/>
+    <text x="44" y="194" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">逻辑验算（税额/换算/退税额）</text>
+    <circle cx="32" cy="216" r="4" fill="#059669" opacity="0.6"/>
+    <text x="44" y="220" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">时间逻辑校验（日期倒挂）</text>
+
+    <text x="24" y="248" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#0F172A">备案齐全性检查</text>
+    <circle cx="32" cy="270" r="4" fill="#059669" opacity="0.6"/>
+    <text x="44" y="274" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">三大类法定单证是否齐全</text>
+    <circle cx="32" cy="296" r="4" fill="#059669" opacity="0.6"/>
+    <text x="44" y="300" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">问题分级：严重 / 风险 / 瑕疵</text>
+  </g>
+
+  <!-- Arrow 2→3 -->
+  <g transform="translate(778, 185)">
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#CBD5E1" stroke-width="2"/>
+    <polygon points="34,-5 44,0 34,5" fill="#CBD5E1"/>
+  </g>
+
+  <!-- Phase 3 -->
+  <g transform="translate(820, 30)">
+    <rect width="340" height="340" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect width="340" height="4" rx="2" fill="#7C3AED"/>
+
+    <circle cx="32" cy="36" r="16" fill="#7C3AED"/>
+    <text x="32" y="41" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="white">3</text>
+    <text x="58" y="41" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#0F172A">目录生成 + 同步</text>
+
+    <text font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="14" fill="#475569">
+      <tspan x="24" y="78">输出符合规范的备案单证目录，</tspan>
+      <tspan x="24" y="100">可选同步至企微智能表格。</tspan>
+    </text>
+
+    <line x1="24" y1="118" x2="316" y2="118" stroke="#F1F5F9" stroke-width="1"/>
+
+    <circle cx="32" cy="142" r="4" fill="#7C3AED" opacity="0.6"/>
+    <text x="44" y="146" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">标准化备案单证目录</text>
+
+    <circle cx="32" cy="168" r="4" fill="#7C3AED" opacity="0.6"/>
+    <text x="44" y="172" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">三大类覆盖检查表</text>
+
+    <circle cx="32" cy="194" r="4" fill="#7C3AED" opacity="0.6"/>
+    <text x="44" y="198" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">缺失单证标注"待补充"</text>
+
+    <circle cx="32" cy="220" r="4" fill="#7C3AED" opacity="0.6"/>
+    <text x="44" y="224" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">企微智能表格自动写入</text>
+
+    <circle cx="32" cy="246" r="4" fill="#7C3AED" opacity="0.6"/>
+    <text x="44" y="250" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13" fill="#475569">单证核对表 + 收汇登记表</text>
+
+    <rect x="24" y="278" width="292" height="46" rx="8" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="170" y="298" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12" font-weight="500" fill="#7C3AED">输出格式</text>
+    <text x="170" y="316" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#6D28D9">.md 文件 + 企微表格</text>
+  </g>
+</svg>
